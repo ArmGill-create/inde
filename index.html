@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Credencial CETIS </title>
+</head>
+<body>
+    <h1>Credencial del CETIS</h1>
+    <form>
+        Nombre: <input type= "text" id="nombre"><br><br>
+        Numero de control: <input type="text" id="control"><br><br>
+        Curp: <input type="text" id="curp"><br><br>
+        Carrera: <input type="text" id="carrera"><br><br>
+        Semestre: <input type="text" id="semestre"><br><br>
+        Grupo: <input type="text" id="grupo"><br><br>
+        <button type="button" onclick="mostrarCredencia()">Mostrar credencial</button>
+    </form>
+    <hr>
+    <h2>Mi credencial</h2>
+    <p id="resultado"></p>
+    <script>
+        function mostrarCredencia() {
+            var nombre = document.getElementById("nombre").value;
+            var control = document.getElementById("control").value;
+            var curp = document.getElementById("curp").value;
+            var carrera = document.getElementById("carrera").value;
+            var semestre = document.getElementById("semestre").value;
+            var grupo = document.getElementById("grupo").value;
+
+            if(nombre == "" || control == "" || curp == "" || carrera == "" || semestre == "" || grupo == ""){
+                alert ("Llena todos los campos");
+                return;
+            }
+            document.getElementById("resultado").innerHTML = "<b>Nombre: </b>" + nombre + "<br>" +
+                "<b>Numero de control: </b>" + control + "<br>"+
+                "<b>Curp: </b>" + curp + "<br>"+
+                "<b>Carrera: </b>" + carrera + "<br>"+
+                "<b>Semestre: </b>" + semestre + "<br>"+
+                "<b>Grupo: </b>" + grupo + "<br>";
+        }
+    </script>
+</body>
+</html>
